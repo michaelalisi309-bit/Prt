@@ -7,7 +7,7 @@ public class Main {
     }
 
     public static String hello() {
-        return "Hello World!";
+        return "Hello World From branch A !";
     }
 
     public static String info() {
