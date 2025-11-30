@@ -11,6 +11,6 @@ public class Main {
     }
 
     public static String info() {
-        return "This is the main project.";
+        return "Information modified by branch B  .";
     }
 }
